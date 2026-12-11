@@ -40,6 +40,7 @@ Consulta el reporte generado directamente aquí: [`outputs/reporte_ejecutivo.md`
 
 ```text
 .
+├── .github/workflows/ci.yml      # Ejecuta pipeline completo + pytest en CI
 ├── data/
 │   ├── raw/meta_ads_2025_raw.csv # Dataset sintético crudo con anomalías controladas
 │   └── processed/                # Salidas limpias y base SQLite generadas por ETL

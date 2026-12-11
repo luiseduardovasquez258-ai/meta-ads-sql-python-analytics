@@ -1,0 +1,279 @@
+{
+  "data_quality": {
+    "total_raw_rows": 325,
+    "valid_rows": 312,
+    "duplicates_removed": 9,
+    "invalid_rows_rejected": 4,
+    "date_formats_normalized": 75,
+    "currency_fields_cleaned": 95
+  },
+  "global_kpis": {
+    "total_spend": 31698.29,
+    "total_revenue": 200806.63,
+    "total_impressions": 9999656,
+    "total_clicks": 165005,
+    "total_conversions": 4583,
+    "ctr_pct": 1.65,
+    "cpc": 0.19,
+    "cpa": 6.92,
+    "roas": 6.33
+  },
+  "monthly_performance": [
+    {
+      "report_month": "2025-01",
+      "spend": 2004.18,
+      "revenue": 11718.67,
+      "impressions": 615899,
+      "clicks": 10104,
+      "conversions": 275,
+      "ctr_pct": 1.64,
+      "cpa": 7.29,
+      "roas": 5.85
+    },
+    {
+      "report_month": "2025-02",
+      "spend": 2068.37,
+      "revenue": 13825.27,
+      "impressions": 653846,
+      "clicks": 10597,
+      "conversions": 309,
+      "ctr_pct": 1.62,
+      "cpa": 6.69,
+      "roas": 6.68
+    },
+    {
+      "report_month": "2025-03",
+      "spend": 2820.46,
+      "revenue": 16407.45,
+      "impressions": 873842,
+      "clicks": 14652,
+      "conversions": 383,
+      "ctr_pct": 1.68,
+      "cpa": 7.36,
+      "roas": 5.82
+    },
+    {
+      "report_month": "2025-04",
+      "spend": 2328.71,
+      "revenue": 14357.06,
+      "impressions": 719923,
+      "clicks": 11871,
+      "conversions": 323,
+      "ctr_pct": 1.65,
+      "cpa": 7.21,
+      "roas": 6.17
+    },
+    {
+      "report_month": "2025-05",
+      "spend": 2420.87,
+      "revenue": 15582.32,
+      "impressions": 766150,
+      "clicks": 12904,
+      "conversions": 359,
+      "ctr_pct": 1.68,
+      "cpa": 6.74,
+      "roas": 6.44
+    },
+    {
+      "report_month": "2025-06",
+      "spend": 2945.42,
+      "revenue": 19478.18,
+      "impressions": 941022,
+      "clicks": 15523,
+      "conversions": 450,
+      "ctr_pct": 1.65,
+      "cpa": 6.55,
+      "roas": 6.61
+    },
+    {
+      "report_month": "2025-07",
+      "spend": 2395.66,
+      "revenue": 15617.19,
+      "impressions": 740120,
+      "clicks": 12444,
+      "conversions": 350,
+      "ctr_pct": 1.68,
+      "cpa": 6.84,
+      "roas": 6.52
+    },
+    {
+      "report_month": "2025-08",
+      "spend": 2397.99,
+      "revenue": 15186.37,
+      "impressions": 764958,
+      "clicks": 12513,
+      "conversions": 343,
+      "ctr_pct": 1.64,
+      "cpa": 6.99,
+      "roas": 6.33
+    },
+    {
+      "report_month": "2025-09",
+      "spend": 3132.26,
+      "revenue": 19058.41,
+      "impressions": 1007780,
+      "clicks": 16256,
+      "conversions": 444,
+      "ctr_pct": 1.61,
+      "cpa": 7.05,
+      "roas": 6.08
+    },
+    {
+      "report_month": "2025-10",
+      "spend": 2596.84,
+      "revenue": 16440.43,
+      "impressions": 824746,
+      "clicks": 13559,
+      "conversions": 375,
+      "ctr_pct": 1.64,
+      "cpa": 6.92,
+      "roas": 6.33
+    },
+    {
+      "report_month": "2025-11",
+      "spend": 2976.61,
+      "revenue": 19457.86,
+      "impressions": 945250,
+      "clicks": 15513,
+      "conversions": 435,
+      "ctr_pct": 1.64,
+      "cpa": 6.84,
+      "roas": 6.54
+    },
+    {
+      "report_month": "2025-12",
+      "spend": 3610.92,
+      "revenue": 23677.42,
+      "impressions": 1146120,
+      "clicks": 19069,
+      "conversions": 537,
+      "ctr_pct": 1.66,
+      "cpa": 6.72,
+      "roas": 6.56
+    }
+  ],
+  "by_objective": [
+    {
+      "objective": "Conversiones",
+      "spend": 14359.12,
+      "revenue": 158247.1,
+      "clicks": 55086,
+      "conversions": 3422,
+      "ctr_pct": 2.36,
+      "cpa": 4.2,
+      "roas": 11.02
+    },
+    {
+      "objective": "Tráfico",
+      "spend": 10457.09,
+      "revenue": 34691.35,
+      "clicks": 59530,
+      "conversions": 930,
+      "ctr_pct": 2.24,
+      "cpa": 11.24,
+      "roas": 3.32
+    },
+    {
+      "objective": "Reconocimiento",
+      "spend": 6882.08,
+      "revenue": 7868.18,
+      "clicks": 50389,
+      "conversions": 231,
+      "ctr_pct": 1.01,
+      "cpa": 29.79,
+      "roas": 1.14
+    }
+  ],
+  "by_placement": [
+    {
+      "placement": "Instagram Feed/Reels",
+      "spend": 15539.82,
+      "revenue": 122570.34,
+      "clicks": 85110,
+      "conversions": 2742,
+      "ctr_pct": 1.88,
+      "cpc": 0.18,
+      "cpa": 5.67,
+      "roas": 7.89
+    },
+    {
+      "placement": "Facebook Feed",
+      "spend": 16158.47,
+      "revenue": 78236.29,
+      "clicks": 79895,
+      "conversions": 1841,
+      "ctr_pct": 1.46,
+      "cpc": 0.2,
+      "cpa": 8.78,
+      "roas": 4.84
+    }
+  ],
+  "campaign_ranking": [
+    {
+      "campaign_name": "CONV_Catalogo_Retargeting",
+      "objective": "Conversiones",
+      "placement": "Instagram Feed/Reels",
+      "spend": 7019.56,
+      "revenue": 102630.82,
+      "conversions": 2184,
+      "ctr_pct": 2.92,
+      "cpa": 3.21,
+      "roas": 14.62
+    },
+    {
+      "campaign_name": "CONV_Prospecting_Lookalike",
+      "objective": "Conversiones",
+      "placement": "Facebook Feed",
+      "spend": 7339.56,
+      "revenue": 55616.28,
+      "conversions": 1238,
+      "ctr_pct": 1.95,
+      "cpa": 5.93,
+      "roas": 7.58
+    },
+    {
+      "campaign_name": "TRAF_Ofertas_Temporada",
+      "objective": "Tráfico",
+      "placement": "Facebook Feed",
+      "spend": 5606.53,
+      "revenue": 19502.32,
+      "conversions": 508,
+      "ctr_pct": 2.02,
+      "cpa": 11.04,
+      "roas": 3.48
+    },
+    {
+      "campaign_name": "TRAF_Blog_Educativo",
+      "objective": "Tráfico",
+      "placement": "Instagram Feed/Reels",
+      "spend": 4850.56,
+      "revenue": 15189.03,
+      "conversions": 422,
+      "ctr_pct": 2.51,
+      "cpa": 11.49,
+      "roas": 3.13
+    },
+    {
+      "campaign_name": "ALC_Branding_Lanzamiento",
+      "objective": "Reconocimiento",
+      "placement": "Instagram Feed/Reels",
+      "spend": 3669.7,
+      "revenue": 4750.49,
+      "conversions": 136,
+      "ctr_pct": 1.11,
+      "cpa": 26.98,
+      "roas": 1.29
+    },
+    {
+      "campaign_name": "ALC_Cobertura_Regional",
+      "objective": "Reconocimiento",
+      "placement": "Facebook Feed",
+      "spend": 3212.38,
+      "revenue": 3117.69,
+      "conversions": 95,
+      "ctr_pct": 0.92,
+      "cpa": 33.81,
+      "roas": 0.97
+    }
+  ]
+}
